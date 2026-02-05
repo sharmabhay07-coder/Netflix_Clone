@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign in Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+body {
+    font-family: Arial, sans-serif;
+     background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(images/netflixbackground.jpg);
+     background-image: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.main {
+   background: rgba(0, 0, 0, 0.6);
+    width: 350px;
+    border-radius: 6px;
+    padding:60px;
+}
+
+h1{
+    color: azure;
+}
+
+.input {
+    background-color: #191818;
+    width: 90%;
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 20px;
+    border:none;
+
+}
+
+
+.forgot {
+    display: block;
+    text-align: right;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+
+.btn {
+    width: 100%;
+    padding: 20px;
+    border: none;
+    color: white;
+    background-color: rgb(229, 9, 20);
+    border-radius: 5px;
+    font-size: 16px;
+    margin:20px 0px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.options a {
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.signup-text {
+    margin-top: 20px;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: white;
+    text-decoration: none;
+}
+.end{
+    font-size: 14px;
+    color: #b3b3b3;
+}
+.end a{
+    text-decoration: none;
+}
+
+ </style>
+</head>
+
+<body>
+    <div class="main">
+        <h1>Sign In</h1>
+        <form >
+            <input type="email" class="input" placeholder="Email or phone number">
+            <input type="password" class="input" placeholder="Password">
+            <button type="submit" class="btn">Sign In</button>
+            
+        </form>
+ 
+         <div class="options">
+            <label> <input type="checkbox"> Remember me</label>
+            <a href="#">Need help?</a>
+        </div>      
+
+       <p class="signup-text">
+            New to Netflix? <a href="#">Sign up now</a>
+        </p>
+
+        <p class="end">
+            This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#">Learn more</a>
+        </p>
+
+       
+    </div>
+</body>
+</html>

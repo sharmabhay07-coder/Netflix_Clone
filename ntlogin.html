@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Who's Watching?</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #141414;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .profiles {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .profile {
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .profile:hover {
+            transform: scale(1.08);
+        }
+
+        .profile img {
+            width: 140px;
+            height: 140px;
+            border-radius: 4px;
+        }
+
+        .profile p {
+            margin-top: 15px;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .manage-btn {
+            margin-top: 40px;
+            padding: 12px 28px;
+            background: transparent;
+            color: gray;
+            border: 1px solid gray;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .manage-btn:hover {
+            color: white;
+            border-color: white;
+        }
+        a{
+            color:  gray;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Who's watching?</h1>
+
+        <div class="profiles">
+
+            <a href="netflixmain.html">
+                <div class="profile">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.ByNkifVPWm-R7eYaW4BdpgHaHa?pid=Api&P=0&h=180" alt="">
+                    <p>Mine </p>
+                </div>
+            </a>
+
+            <a href="netflixmain.html">
+                <div class="profile">
+                    <img src="https://img.freepik.com/premium-vector/cute-woman-avatar-profile-vector-illustration_1058532-14546.jpg?w=2000"
+                        alt="">
+                    <p>someone</p>
+                </div>
+            </a>
+
+            <a href="netflixmain.html">
+                <div class="profile">
+                    <img src="https://img.freepik.com/premium-photo/software-engineer-digital-avatar-generative-ai_934475-8997.jpg?w=2000"
+                        alt="">
+                    <p>yhwach</p>
+                </div>
+            </a>
+            <a href="netflixmain.html">
+                <div class="profile">
+                    <img src="https://freesvg.org/img/winkboy.png" alt="">
+                    <p>wickss</p>
+                </div>
+            </a>
+            <a href="netflixmain.html">
+                <div class="profile">
+                    <img src="https://img.freepik.com/premium-photo/fun-unique-cartoon-profile-picture-that-represents-your-style-personality_1283595-14213.jpg?w=1060"
+                        alt="">
+                    <p>no-one</p>
+                </div>
+            </a>
+
+        </div>
+
+        <button class="manage-btn">Manage Profiles</button>
+    </div>
+
+</body>
+
+</html>
